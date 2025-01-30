@@ -50,3 +50,6 @@ vagrant --version
 
 5. Optional: Install VirtualBox (Vagrant Provider)
 sudo apt install virtualbox -y
+# For Libvirt/KVM (alternative):
+apt install vagrant-libvirt -y
+```
