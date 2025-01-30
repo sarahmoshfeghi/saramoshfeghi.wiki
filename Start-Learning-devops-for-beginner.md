@@ -1,11 +1,12 @@
-Book : Bradley Smith Devops
+Book : Bradley Smith Dev ops
 
-# Requirement 
+Requirement 
 1. Ubuntu Linux
 ```
 git clone https://github.com/bradleyd/devops_for_the_desperate.git
 ```
 2.install vagrant
+
 site : https://developer.hashicorp.com/vagrant/install
 ```
 # 1. Add HashiCorp's GPG Key
