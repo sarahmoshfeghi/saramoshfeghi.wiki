@@ -1,4 +1,4 @@
-Book : Bradley Smith Dev ops
+Book : Bradley_Smith_DevOps_for_the_Desperate_A_Hands_On_Survival_Guide.pdf
 
 Requirement 
 1. Ubuntu Linux
