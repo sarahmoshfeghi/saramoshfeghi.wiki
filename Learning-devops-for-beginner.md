@@ -8,6 +8,7 @@ git clone https://github.com/bradleyd/devops_for_the_desperate.git
 2. Install vagrant
 
 git :  https://github.com/hashicorp/vagrant
+
 site : https://developer.hashicorp.com/vagrant/install
 ```
 # 1. Add HashiCorp's GPG Key
