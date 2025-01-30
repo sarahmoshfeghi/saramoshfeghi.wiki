@@ -6,6 +6,8 @@ Requirement
 iso 👍 
 apt update && sudo apt install open-vm-tools open-vm-tools-desktop -y
 change Display 
+apt install git 
+apt install nano 
 ```
 ```
 git clone https://github.com/bradleyd/devops_for_the_desperate.git
