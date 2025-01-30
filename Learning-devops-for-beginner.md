@@ -20,7 +20,7 @@ sudo apt update
 sudo apt install vagrant -y
 # 5. Verify Installation
 vagrant --version
-```
+
 The commands you provided are correct for installing Vagrant on Ubuntu. Here’s a step-by-step breakdown:
 1. Add HashiCorp's GPG Key
 
