@@ -4,7 +4,7 @@ site : https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.h
 
 site : https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html
 
-# Ansoble Key Concepts Recap:
+# Ansible Key Concepts Recap:
 
     Inventory: List of managed hosts.
     Modules: Actions performed on hosts (e.g., install packages, manage files).
